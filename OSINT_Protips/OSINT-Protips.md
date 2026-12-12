@@ -801,7 +801,7 @@ Attatched image:
 People tend to re-use the same usernames across multiple platforms. Use this to your advantage to find new pivot points. 
 
 - [https://whatsmyname.app](https://whatsmyname.app/) 
-- [https://usersearch.org/index.php](https://usersearch.org/index.php) 
+- [https://usersearch.com/](https://usersearch.com/) 
 - [https://idcrawl.com](https://www.idcrawl.com/) 
 - [https://seintpl.github.io/NAMINT/](https://seintpl.github.io/NAMINT/) 
 
