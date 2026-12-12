@@ -9,8 +9,8 @@
   Social media username checker. Gather information on the taken username and get a summary of who the person is.
 - [IDCrawl](https://www.idcrawl.com/)  
   A free people search engine that organizes social network information, deep web information, phone numbers, email addresses and more.
-- [UserSearch](https://usersearch.org/index.php)  
-  Search by username or email to find anyone using this free social network reverse lookup tool. Lookup profiles on social media and dating sites.
+- [UserSearch](https://usersearch.com/)  
+  Research usernames, email addresses and phone numbers. Some username searches are free without an account; full access requires an account and premium data is paid.
 - [UserHunt](https://userhunt.co/)  
   A username search engine that goes to all the social, tech and creative sites to check if a username is taken or is available.
 - [InstantUsername](https://instantusername.com/)  
